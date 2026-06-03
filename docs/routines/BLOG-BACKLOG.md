@@ -16,7 +16,7 @@ Prioritized queue of blog topics for the `publish-industry-blog` routine. The ro
 | 4 | queued | Restaurants (fine dining) | Delivery | Guest experience framing | fine dining robot waiter | 1800 | qsr-roi |
 | 5 | queued | Cloud kitchens | Delivery | Throughput at peak hours | cloud kitchen robot | 1800 | qsr-roi |
 | 6 | queued | Hospitals (multi-specialty) | Delivery | Pharmacy-to-ward supply chain | hospital delivery robot india | 2500 | hospital-pilot |
-| 7 | queued | Hospitals (infection control) | Disinfection/UV | Post-COVID ICU protocols | hospital disinfection robot | 2200 | hospital-pilot |
+| 7 | pr-open | Hospitals (infection control) | Disinfection/UV | Post-COVID ICU protocols | hospital disinfection robot | 2200 | hospital-pilot |
 | 8 | queued | Elder care homes | Guiding + delivery | Staff augmentation, dignity | elder care robot india | 2000 | — |
 | 9 | queued | Diagnostic chains | Delivery | Sample transport automation | lab sample transport robot | 1800 | hospital-pilot |
 | 10 | queued | Shopping malls | Cleaning (KLEENBOT) | After-hours floor cleaning | mall cleaning robot india | 2000 | mall-rfp |
