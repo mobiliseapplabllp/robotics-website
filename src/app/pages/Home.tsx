@@ -288,7 +288,7 @@ export function Home() {
               <span className="text-cyan-400 text-sm font-semibold">Authorized KEENON Robotics Partner — India</span>
             </div>
 
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-black leading-[0.95] mb-6 tracking-tight">
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-black leading-[1.1] mb-6 tracking-tight">
               <span className="text-white">Your facility runs 24/7.</span>
               <br className="hidden sm:inline" />
               <span className="text-white"> Now your </span>

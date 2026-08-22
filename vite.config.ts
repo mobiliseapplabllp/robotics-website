@@ -17,6 +17,15 @@ export default defineConfig({
     },
   },
 
+  server: {
+    // Dev-only: forwards /api/* to scripts/dev-api-server.mjs (`npm run dev:api`),
+    // a local stand-in for Vercel's serverless functions. No effect on the
+    // production build — Vercel serves api/*.js directly there.
+    proxy: {
+      '/api': 'http://localhost:3001',
+    },
+  },
+
   // File types to support raw imports. Never add .css, .tsx, or .ts files to this.
   assetsInclude: ['**/*.svg', '**/*.csv'],
 

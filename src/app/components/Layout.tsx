@@ -1,10 +1,10 @@
 import { Suspense, useState, useEffect, useRef } from "react";
 import { Link, useLocation, Outlet } from "react-router";
 import { motion, AnimatePresence } from "motion/react";
-import { Menu, X, ChevronDown, Phone, Mail, MapPin, ArrowRight, Linkedin, Twitter, Youtube, Instagram } from "lucide-react";
+import { Menu, X, ChevronDown, Phone, Mail, MapPin, ArrowRight, Linkedin, Twitter, Youtube, Instagram, Facebook } from "lucide-react";
 import { PRODUCTS } from "../data/products";
 import { PageLoader } from "./PageLoader";
-import { NewsletterSignup } from "./NewsletterSignup";
+import { MarketingOptIn } from "./MarketingOptIn";
 
 export function Layout() {
   const [mobileOpen, setMobileOpen] = useState(false);
@@ -282,6 +282,36 @@ export function Layout() {
         </Suspense>
       </main>
 
+      {/* WhatsApp Floating Button */}
+      <a
+        href="https://wa.me/919289902728?text=Hello!%20I%20have%20an%20enquiry%20about%20your%20service%20robots"
+        target="_blank"
+        rel="noopener noreferrer"
+        title="Chat with us on WhatsApp"
+        className="whatsapp-float-btn fixed md:bottom-[68px] bottom-[73px] left-[30px] md:left-[50px] z-[9998] flex items-center no-underline transition-all duration-300 group focus:outline-none focus-visible:ring-2 focus-visible:ring-green-300 focus-visible:ring-offset-2 focus-visible:ring-offset-[#050a14]"
+      >
+        {/* WhatsApp Icon Wrapper with Pulse */}
+        <div className="whatsapp-icon-wrapper relative w-[50px] h-[50px] md:w-[60px] md:h-[60px] bg-[#25d366] rounded-full flex items-center justify-center shadow-[0_4px_10px_rgba(0,0,0,0.3)] transition-all duration-300 group-hover:scale-110 group-hover:bg-[#20ba5a] group-hover:shadow-[0_6px_15px_rgba(0,0,0,0.4)]">
+          {/* Pulsing ring effect */}
+          <div className="absolute inset-0 bg-[#25d366] rounded-full -z-10 opacity-70 wa-pulse" />
+
+          {/* WhatsApp Icon */}
+          <svg
+            className="w-[28px] h-[28px] md:w-[34px] md:h-[34px] text-white transition-transform duration-300 group-hover:rotate-10"
+            fill="currentColor"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.272-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.411-2.391-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378c-1.51.857-2.813 2.007-3.746 3.369-1.142 1.637-1.748 3.500-1.748 5.653 0 .584.063 1.173.188 1.743l-2.052 7.504 7.723-2.027c1.491.411 2.901.746 4.6.746 5.114 0 9.26-4.122 9.27-9.193.005-2.462-.964-4.778-2.716-6.514-1.755-1.733-4.088-2.686-6.52-2.686z" />
+          </svg>
+        </div>
+
+        {/* Tooltip - Hidden on Mobile */}
+        <span className="whatsapp-tooltip hidden md:block bg-[#333] text-white px-[15px] py-[8px] rounded-lg text-[14px] font-semibold ml-3 opacity-0 invisible transform -translate-x-[10px] transition-all duration-300 group-hover:opacity-100 group-hover:visible group-hover:translate-x-0 shadow-[0_4px_8px_rgba(0,0,0,0.15)] whitespace-nowrap font-sans">
+          Chat with us!
+        </span>
+      </a>
+
       {/* Footer */}
       <footer className="bg-[#030710] border-t border-white/10">
         {/* Newsletter band — full-width, sits above the column grid */}
@@ -292,10 +322,10 @@ export function Layout() {
                 Stay in the loop
               </div>
               <p className="text-white/70 text-sm leading-relaxed max-w-md">
-                Get one short email a month about service robotics in India — economics, customer stories, product news. Written by our team, not a marketing bot.
+                Get notified about new products, special offers, and demo invites — pick WhatsApp, SMS, Email, or all three.
               </p>
             </div>
-            <NewsletterSignup />
+            <MarketingOptIn />
           </div>
         </div>
 
@@ -319,10 +349,11 @@ export function Layout() {
               </p>
               <ul className="flex gap-3" aria-label="Social media">
                 {[
-                  { Icon: Linkedin, label: "LinkedIn", href: "#" },
-                  { Icon: Twitter, label: "Twitter / X", href: "#" },
-                  { Icon: Youtube, label: "YouTube", href: "#" },
-                  { Icon: Instagram, label: "Instagram", href: "#" },
+                  { Icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/company/MobiliseAppLab" },
+                  { Icon: Twitter, label: "Twitter / X", href: "https://x.com/MobiliseAppLab" },
+                  { Icon: Youtube, label: "YouTube", href: "https://www.youtube.com/@MobiliseAppLab" },
+                  { Icon: Instagram, label: "Instagram", href: "https://www.instagram.com/MobiliseAppLab" },
+                  { Icon: Facebook, label: "Facebook", href: "https://www.facebook.com/MobiliseAppLab" },
                 ].map(({ Icon, label, href }) => (
                   <li key={label}>
                     <a
@@ -364,15 +395,15 @@ export function Layout() {
               <ul className="space-y-3">
                 <li className="flex items-start gap-2 text-white/60 text-sm">
                   <MapPin className="w-4 h-4 text-cyan-400 mt-0.5 shrink-0" aria-hidden="true" />
-                  <span>Plot No. 62/B, HSIIDC, Sector 31, Faridabad, Haryana - 121006</span>
+                  <span>Plot No. 57, Sector 27C, Faridabad, Haryana - 121003 (INDIA)</span>
                 </li>
                 <li className="flex items-center gap-2 text-white/60 text-sm">
                   <Phone className="w-4 h-4 text-cyan-400 shrink-0" aria-hidden="true" />
-                  <a href="tel:+919599194330" className="hover:text-cyan-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded">+91-9599194330</a>
+                  <a href="tel:+919289984294" className="hover:text-cyan-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded">+91-9289984294</a>
                 </li>
                 <li className="flex items-center gap-2 text-white/60 text-sm">
                   <Mail className="w-4 h-4 text-cyan-400 shrink-0" aria-hidden="true" />
-                  <a href="mailto:ashish.sharma@mobilise.co.in" className="hover:text-cyan-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded">ashish.sharma@mobilise.co.in</a>
+                  <a href="mailto:contact@mobilise.co.in" className="hover:text-cyan-400 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 rounded">contact@mobilise.co.in</a>
                 </li>
               </ul>
             </div>

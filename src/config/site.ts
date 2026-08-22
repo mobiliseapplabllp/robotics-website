@@ -13,19 +13,20 @@ export const SITE = {
     "Mobilise Robotics is India's authorized KEENON Robotics partner. Autonomous delivery, cleaning, and service robots for hospitality, healthcare, retail, and enterprise.",
   url: "https://fmrobots.in",
   ogImage: "/og-image.jpg", // TODO: add a 1200x630 PNG/JPG at public/og-image.jpg
-  email: "ashish.sharma@mobilise.co.in",
-  phone: "+91-9599194330",
+  email: "contact@mobilise.co.in",
+  phone: "+91-9289984294",
   address: {
-    street: "Plot No. 62/B, HSIIDC, Sector 31",
+    street: "Plot No. 57, Sector 27C",
     locality: "Faridabad",
     region: "Haryana",
-    postalCode: "121006",
+    postalCode: "121003",
     country: "IN",
   },
   social: {
-    linkedin: "",
-    twitter: "",
-    youtube: "",
-    instagram: "",
+    linkedin: "https://www.linkedin.com/company/MobiliseAppLab",
+    twitter: "https://x.com/MobiliseAppLab",
+    youtube: "https://www.youtube.com/@MobiliseAppLab",
+    instagram: "https://www.instagram.com/MobiliseAppLab/",
+    facebook: "https://www.facebook.com/MobiliseAppLab",
   },
 } as const;
